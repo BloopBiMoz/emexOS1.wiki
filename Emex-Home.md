@@ -6,15 +6,7 @@
 
 <p align="left">
   <a href="https://www.youtube.com/watch?v=9bWC2nRS4B0">
-   [[https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg]]
-  </a>
-</p>
-
-### Kernel Recipes 2022 tech-talk with live demo
-
-<p align="left">
-  <a href="https://youtu.be/tI0nnfuHsGs">
-    [[imgs/tilck_kr2022.png]]
+   [[https://img.youtube.com/vi/9bWC2nRS4B0/maxresdefault.jpg]]
   </a>
 </p>
 
