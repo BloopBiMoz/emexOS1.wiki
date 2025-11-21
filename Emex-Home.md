@@ -11,5 +11,5 @@
 
 Check out how to build & emulate emexOS:
 
-* [Building](docs/Building_emexOS_from_source.md)
-* [Emulating](docs/Emulating_emexOS_binary_using_QEMU.md)
+* [Building](https://github.com/BloopBiMoz/emexOS1/blob/main/docs/Building_emexOS_from_source.md)
+* [Emulating](https://github.com/BloopBiMoz/emexOS1/blob/main/docs/Emulating_emexOS_binary_using_QEMU.md)
