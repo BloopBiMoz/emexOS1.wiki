@@ -1,3 +1,49 @@
 <a href="https://www.youtube.com/watch?v=9bWC2nRS4B0" target="_blank">
- <img src="https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg" alt="Presentation Video" border="10" />
+ <img src="https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg" alt="Presentation Video" width="240" height="180" border="10" />
 </a>
+### Presentation video
+
+<p align="left">
+  <a href="https://www.youtube.com/watch?v=9bWC2nRS4B0">
+    [[https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg]]
+  </a>
+</p>
+
+### Kernel Recipes 2022 tech-talk with live demo
+
+<p align="left">
+  <a href="https://youtu.be/tI0nnfuHsGs">
+    [[imgs/tilck_kr2022.png]]
+  </a>
+</p>
+
+
+### Documentation
+
+Check Tilck's HOWTOs and documentation in `docs/`:
+
+   * [Contributing](https://github.com/vvaltchev/tilck/blob/master/docs/contributing.md)
+   * [Building](https://github.com/vvaltchev/tilck/blob/master/docs/building.md)
+   * [Testing](https://github.com/vvaltchev/tilck/blob/master/docs/testing.md)
+   * [Debugging](https://github.com/vvaltchev/tilck/blob/master/docs/debugging.md)
+   * [Syscalls](https://github.com/vvaltchev/tilck/blob/master/docs/syscalls.md)
+   * [Coverage](https://github.com/vvaltchev/tilck/blob/master/docs/coverage.md)
+
+
+### Screenshots
+
+You can get a rough idea of what Tilck can do by taking a look at the
+list of Linux programs supported that it can run. Note: all of them
+can be downloaded using its `build_toolchain` script.
+
+* [BusyBox](https://github.com/vvaltchev/tilck/wiki/BusyBox-on-Tilck)
+* [Vim](https://github.com/vvaltchev/tilck/wiki/Vim-on-Tilck)
+* [fbDOOM](https://github.com/vvaltchev/tilck/wiki/fbDOOM-on-Tilck)
+* [Micropython](https://github.com/vvaltchev/tilck/wiki/Micropython-on-Tilck)
+* [Lua](https://github.com/vvaltchev/tilck/wiki/Lua-on-Tilck)
+* [Framebuffer apps](https://github.com/vvaltchev/tilck/wiki/Tfblib-examples-on-Tilck)
+
+Also, you can take a look at some Tilck-specific features:
+* [Tilck's sysfs](https://github.com/vvaltchev/tilck/wiki/Tilck's-sysfs)
+* [Tilck's debugpanel](https://github.com/vvaltchev/tilck/wiki/Tilck's-debugpanel)
+
