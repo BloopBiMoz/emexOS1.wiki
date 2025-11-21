@@ -11,5 +11,5 @@
 
 Check out how to build & emulate emexOS:
 
-* [Building](https://)
-* [Emulating](https://)
+* [Building](docs/Building_emexOS_from_source.md)
+* [Emulating](docs/Emulating_emexOS_binary_using_QEMU.md)
