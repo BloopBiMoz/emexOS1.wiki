@@ -6,7 +6,7 @@
 
 <p align="left">
   <a href="https://www.youtube.com/watch?v=9bWC2nRS4B0">
-   <img src="https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg" alt="Presentation Video" width="1920" height="1080" border="10" />
+   <img src="https://img.youtube.com/vi/9bWC2nRS4B0/mqdefault.jpg" alt="Presentation Video" width="1080" height="1920" border="10" />
   </a>
 </p>
 
